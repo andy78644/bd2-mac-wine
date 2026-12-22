@@ -1,0 +1,13 @@
+# 遊戲、Wine 環境與執行檔都不放進 repo
+*.exe
+*.dll
+*.drv
+*.so
+*.dylib
+*.log
+*.reg
+*.sparsebundle/
+*.tar.xz
+.DS_Store
+__pycache__/
+prefix/
